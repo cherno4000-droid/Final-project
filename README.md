@@ -3,7 +3,8 @@
 
 
 By cherno BARRY prefered NAME :  Barry  Freshman at Temple University
-
+heres a walkthrough vidieo me demonstrading my program 
+https://youtube.com/shorts/TYHp0smUtz4?feature=share
 ## What it does
 
 A console program for swing traders. It plans a trade before you take it, logs the result afterward, and shows your stats.
